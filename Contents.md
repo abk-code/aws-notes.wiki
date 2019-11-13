@@ -12,3 +12,5 @@ Welcome to the aws-notes wiki!
 
 5. [IAM](https://github.com/abk-code/aws-notes/wiki/IAM)
 
+6. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+
