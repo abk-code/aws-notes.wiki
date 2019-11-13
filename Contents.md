@@ -8,17 +8,25 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 2. [IAM](https://github.com/abk-code/aws-notes/wiki/IAM)
 
-3. [EC2 Basics](https://github.com/abk-code/aws-notes/wiki/EC2-Basics)
+## COMPUTE
 
-4. [EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
+1. [EC2 Basics](https://github.com/abk-code/aws-notes/wiki/EC2-Basics)
 
-5. [EC2 Advanced](https://github.com/abk-code/aws-notes/wiki/EC2-Advanced)
+2. [EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
 
-6. [Serverless and Lambda](https://github.com/abk-code/aws-notes/wiki/Serverless---Lambda)
+3. [EC2 Advanced](https://github.com/abk-code/aws-notes/wiki/EC2-Advanced)
 
-7. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+4. [Serverless and Lambda](https://github.com/abk-code/aws-notes/wiki/Serverless---Lambda)
 
-8. [EBS](https://github.com/abk-code/aws-notes/wiki/EBS)
+## Storage
 
-9. [Networking Fundamentals](https://github.com/abk-code/aws-notes/wiki/Networking-Fundamentals)
+1. [EBS](https://github.com/abk-code/aws-notes/wiki/EBS)
+
+## Networking Fundamentals
+
+1. [Networking Fundamentals](https://github.com/abk-code/aws-notes/wiki/Networking-Fundamentals)
+
+## MISC
+
+1. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
