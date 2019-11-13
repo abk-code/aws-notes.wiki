@@ -9,3 +9,6 @@ Welcome to the aws-notes wiki!
 3. [EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
 
 4. [EC2 Advanced](https://github.com/abk-code/aws-notes/wiki/EC2-Advanced)
+
+5. [IAM](https://github.com/abk-code/aws-notes/wiki/IAM)
+
