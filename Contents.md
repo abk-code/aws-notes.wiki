@@ -1,18 +1,20 @@
-Welcome to the aws-notes wiki!
+Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 ## Contents
 
 0. [AWS Fundamentals and Terminology](https://github.com/abk-code/aws-notes/wiki/AWS-Fundamentals-and-terminology)
 
-1. [Serverless and Lambda](https://github.com/abk-code/aws-notes/wiki/Serverless---Lambda)
+1. [High Availability and Fault Tolerance](https://github.com/abk-code/aws-notes/wiki/HA-and-FT)
 
-2. [EC2 Basics](https://github.com/abk-code/aws-notes/wiki/EC2-Basics)
+2. [IAM](https://github.com/abk-code/aws-notes/wiki/IAM)
 
-3. [EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
+3. [EC2 Basics](https://github.com/abk-code/aws-notes/wiki/EC2-Basics)
 
-4. [EC2 Advanced](https://github.com/abk-code/aws-notes/wiki/EC2-Advanced)
+4. [EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
 
-5. [IAM](https://github.com/abk-code/aws-notes/wiki/IAM)
+5. [EC2 Advanced](https://github.com/abk-code/aws-notes/wiki/EC2-Advanced)
 
-6. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+6. [Serverless and Lambda](https://github.com/abk-code/aws-notes/wiki/Serverless---Lambda)
+
+7. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
