@@ -18,3 +18,5 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 7. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
+8. [EBS](https://github.com/abk-code/aws-notes/wiki/EBS)
+
