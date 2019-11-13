@@ -5,3 +5,5 @@ Welcome to the aws-notes wiki!
 1.[Serverless and Lambda](https://github.com/abk-code/aws-notes/wiki/Serverless---Lambda)
 
 2.[EC2 Basics](https://github.com/abk-code/aws-notes/wiki/EC2-Basics)
+
+3.[EC2 Intermediate](https://github.com/abk-code/aws-notes/wiki/EC2-Intermediate)
