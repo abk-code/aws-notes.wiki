@@ -32,7 +32,9 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 11. [Bastion, NAT gw/instances](https://github.com/abk-code/aws-notes/wiki/Bastion-Hosts,-NAT-Gateways-Instances)
 
+12. [R53/DNS](https://github.com/abk-code/aws-notes/wiki/R53---DNS-summary)
+
 ## MISC
 
-9. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+13. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
