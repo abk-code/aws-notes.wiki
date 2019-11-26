@@ -36,7 +36,11 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 13. [R53/DNS](https://github.com/abk-code/aws-notes/wiki/R53---DNS-summary)
 
+## DB
+
+14. [DB fundamentals])https://github.com/abk-code/aws-notes/wiki/DB---terminology-summary)
+
 ## MISC
 
-14. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+15. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
