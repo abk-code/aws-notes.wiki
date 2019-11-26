@@ -28,7 +28,7 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 9. [VPC](https://github.com/abk-code/aws-notes/wiki/VPC)
 
-10. [Bastion, NAT gw/instances] (https://github.com/abk-code/aws-notes/wiki/Bastion-Hosts,-NAT-Gateways-Instances)
+10. [Bastion, NAT gw/instances](https://github.com/abk-code/aws-notes/wiki/Bastion-Hosts,-NAT-Gateways-Instances)
 
 ## MISC
 
