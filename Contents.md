@@ -26,6 +26,8 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 8. [Networking Fundamentals](https://github.com/abk-code/aws-notes/wiki/Networking-Fundamentals)
 
+9. [VPC](https://github.com/abk-code/aws-notes/wiki/VPC)
+
 ## MISC
 
 9. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
