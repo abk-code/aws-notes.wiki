@@ -22,19 +22,21 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 7. [EBS](https://github.com/abk-code/aws-notes/wiki/EBS)
 
+8. [S3](https://github.com/abk-code/aws-notes/wiki/S3)
+
 ## NETWORKING
 
-8. [Networking Fundamentals](https://github.com/abk-code/aws-notes/wiki/Networking-Fundamentals)
+9. [Networking Fundamentals](https://github.com/abk-code/aws-notes/wiki/Networking-Fundamentals)
 
-9. [VPC](https://github.com/abk-code/aws-notes/wiki/VPC)
+10. [VPC](https://github.com/abk-code/aws-notes/wiki/VPC)
 
-10. [VPC Peering and endpoints](https://github.com/abk-code/aws-notes/wiki/VPC-peering-and-endpoints)
+11. [VPC Peering and endpoints](https://github.com/abk-code/aws-notes/wiki/VPC-peering-and-endpoints)
 
-11. [Bastion, NAT gw/instances](https://github.com/abk-code/aws-notes/wiki/Bastion-Hosts,-NAT-Gateways-Instances)
+12. [Bastion, NAT gw/instances](https://github.com/abk-code/aws-notes/wiki/Bastion-Hosts,-NAT-Gateways-Instances)
 
-12. [R53/DNS](https://github.com/abk-code/aws-notes/wiki/R53---DNS-summary)
+13. [R53/DNS](https://github.com/abk-code/aws-notes/wiki/R53---DNS-summary)
 
 ## MISC
 
-13. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+14. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
