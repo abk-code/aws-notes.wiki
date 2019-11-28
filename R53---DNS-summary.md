@@ -29,9 +29,7 @@ There are 3 types of health checks
 2. Health checks that monitor other health check (They are referred as calculated health checks)
 3. Health checks that monitor cloud watch alarms 
 
-18% or more is healthy, under that means unhealthy. Cccccclceggtdrugktkvbentbvnkiueukivnggdfuikf
-Cccccclceggtgflkdeifeflecvdrhvhjnvvdeljgcunc
-
+18% or more is healthy, under that means unhealthy. 
 
 
 How to register a domain using R53.
