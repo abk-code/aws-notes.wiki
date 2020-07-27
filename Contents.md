@@ -46,6 +46,9 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 16. [AWS Glue](https://github.com/abk-code/aws-notes/wiki/aws-glue)
 
+17. [EMR](https://github.com/abk-code/aws-notes/wiki/EMR)
+
+
 ## MISC
 
 16. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
