@@ -44,6 +44,7 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 15. [Processing Big Data](https://github.com/abk-code/aws-notes/wiki/processing-big-data)
 
+16. [AWS Glue](https://github.com/abk-code/aws-notes/wiki/aws-glue)
 
 ## MISC
 
