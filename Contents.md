@@ -48,6 +48,8 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 17. [EMR](https://github.com/abk-code/aws-notes/wiki/EMR)
 
+18. [spark-hive-pig](https://github.com/abk-code/aws-notes/wiki/spark-hive-pig)
+
 
 ## MISC
 
