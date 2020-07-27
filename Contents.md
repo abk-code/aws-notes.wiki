@@ -40,7 +40,12 @@ Welcome to the aws-notes wiki! based on Linux Academy's CSA-A course.
 
 14. [DB fundamentals](https://github.com/abk-code/aws-notes/wiki/DB---terminology-summary)
 
+## AWS Big Data
+
+15. [Processing Big Data](https://github.com/abk-code/aws-notes/wiki/processing-big-data)
+
+
 ## MISC
 
-15. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
+16. [CloudFormation](https://github.com/abk-code/aws-notes/wiki/CloudFormation)
 
